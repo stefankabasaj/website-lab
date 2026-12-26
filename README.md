@@ -1,7 +1,5 @@
 # Website Lab
 
-Repository reserved for web interface prototypes.
+A repository reserved for web interface experiments. No working prototype is currently published here.
 
-No working prototype has been published.
-
-For completed work, see my [portfolio](https://stefankabasaj.me) or [GitHub profile](https://github.com/stefankabasaj).
+For completed work, visit [stefkabasaj.com](https://www.stefkabasaj.com) or browse the [GitHub profile](https://github.com/stefankabasaj).
